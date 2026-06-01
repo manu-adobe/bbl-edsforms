@@ -1,5 +1,11 @@
 mountpoints:
   /:
+<<<<<<< HEAD
     url: "https://author-p130360-e1272151.adobeaemcloud.com/bin/franklin.delivery/adobe-rnd/aem-boilerplate-xwalk/main"
     type: "markup"
     suffix: ".html"
+=======
+  url: https://author-p202154-e2091662.adobeaemcloud.com/bin/franklin.delivery/manu-adobe/bbl-edsforms/main
+  type: "markup"
+  suffix: ".html"
+>>>>>>> 91ebfff (Add AEM integration configuration)
